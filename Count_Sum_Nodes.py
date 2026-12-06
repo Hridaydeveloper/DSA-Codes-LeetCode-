@@ -1,13 +1,8 @@
-# Online Python compiler (interpreter)
-# Write and run Python online using this editor.
-
-from collections import deque
 class Tree(object):
     def __init__(self, val=0, left=None, right=None):
         self.val = val
         self.left = left
         self.right = right
-
 
 root = Tree(3)
 root.left = Tree(9)

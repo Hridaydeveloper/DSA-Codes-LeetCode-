@@ -5,15 +5,12 @@ class Solution(object):
         :rtype: int
         """
 
+        cost.sort(reverse = True)
         total = sum(cost)
-        if len(cost) <= 2:
-            return total
-        else:
-            cost.sort(reverse = True)
-            price = 0
-            i = 2
-            while i < len(cost):
-                price += cost[i]
-                i += 3
+        price = 0
+        i = 2
+        while i < len(cost):
+            price += cost[i]
+            i += 3
         
-            return total - price
+        return total - price

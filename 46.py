@@ -7,9 +7,9 @@ class Solution(object):
         n = 1
         for i in range(len(nums)):
             n = n * (i + 1)
-
+        nums.sort()
         stack = []
-        stack.append(nums.copy())
+        stack.append(nums[:])
 
         while n > 1:
             l = len(nums) - 2
@@ -28,7 +28,7 @@ class Solution(object):
                     nums[l], nums[k] = nums[k], nums[l]
                     nums[l + 1 : ] = reversed(nums[l + 1 : ])
 
-                    stack.append(nums.copy())
+                    stack.append(nums[:])
                     break
             n -= 1
 
